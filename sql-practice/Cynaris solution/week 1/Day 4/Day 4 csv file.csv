@@ -1,0 +1,31 @@
+sale_id,sale_date,customer_name,city,region,salesperson,product,category,quantity,unit_price,amount,status
+1,05-01-2026,Aarav Sharma,Bengaluru,South,Anil Kumar,Smartphone,Electronics,1,24999,24999,Completed
+2,09-01-2026,Meera Iyer,Chennai,South,Sushma Rao,Office Chair,Furniture,2,6500,13000,Completed
+3,14-01-2026,Karan Mehta,Mumbai,West,Nikhil Shah,Headphones,Electronics,3,1999,5997,Completed
+4,20-01-2026,Ananya Rao,Bengaluru,South,Anil Kumar,Notebook Pack,Stationery,10,150,1500,Completed
+5,27-01-2026,Rohit Verma,Delhi,North,Harpreet Singh,Laptop,Electronics,1,55000,55000,Pending
+6,02-02-2026,Priya Nair,Hyderabad,South,Sushma Rao,Study Table,Furniture,1,8200,8200,Completed
+7,06-02-2026,Arjun Reddy,Hyderabad,South,Anil Kumar,Smartphone,Electronics,2,22999,45998,Cancelled
+8,11-02-2026,Divya Menon,Bengaluru,South,Sushma Rao,Gel Pens,Stationery,25,40,1000,Completed
+9,15-02-2026,Aarav Sharma,Bengaluru,South,Anil Kumar,Wireless Mouse,Electronics,2,899,1798,Completed
+10,19-02-2026,Sneha Kulkarni,Pune,West,Pooja Desai,Bookshelf,Furniture,1,7400,7400,Returned
+11,25-02-2026,Vikram Singh,Delhi,North,Tara Malhotra,Smartwatch,Electronics,1,12999,12999,Completed
+12,03-03-2026,Meera Iyer,Chennai,South,Sushma Rao,Desk Lamp,Furniture,3,1200,3600,Completed
+13,08-03-2026,Karan Mehta,Mumbai,West,Nikhil Shah,Smartphone,Electronics,1,24999,24999,Pending
+14,12-03-2026,Ananya Rao,Bengaluru,South,Anil Kumar,Laptop,Electronics,1,58000,58000,Completed
+15,18-03-2026,Rahul Joshi,Mumbai,West,Pooja Desai,Stapler,Stationery,5,120,600,Completed
+16,22-03-2026,Priya Nair,Hyderabad,South,Sushma Rao,Headphones,Electronics,2,2499,4998,Completed
+17,29-03-2026,Aditi Kapoor,Delhi,North,Harpreet Singh,Sofa Set,Furniture,1,32000,32000,Completed
+18,04-04-2026,Arjun Reddy,Hyderabad,South,Anil Kumar,Phone Case,Accessories,4,499,1996,Completed
+19,09-04-2026,Divya Menon,Bengaluru,South,Sushma Rao,Smartphone,Electronics,1,26999,26999,Completed
+20,15-04-2026,Vikram Singh,Delhi,North,Tara Malhotra,Notebook Pack,Stationery,6,150,900,Cancelled
+21,21-04-2026,Sneha Kulkarni,Pune,West,Nikhil Shah,Phone Case,Accessories,3,599,1797,Completed
+22,28-04-2026,Rohit Verma,Delhi,North,Harpreet Singh,Wireless Mouse,Electronics,4,999,3996,Completed
+23,03-05-2026,Aarav Sharma,Bengaluru,South,Anil Kumar,Office Chair,Furniture,1,7200,7200,Pending
+24,10-05-2026,Meera Iyer,Chennai,South,Sushma Rao,Smartwatch,Electronics,1,13999,13999,Completed
+25,16-05-2026,Rahul Joshi,Mumbai,West,Pooja Desai,Laptop,Electronics,1,61000,61000,Completed
+26,22-05-2026,Aditi Kapoor,Delhi,North,Tara Malhotra,Gel Pens,Stationery,12,40,480,Completed
+27,30-05-2026,Karan Mehta,Mumbai,West,Nikhil Shah,Headphones,Electronics,1,1999,1999,Returned
+28,05-06-2026,Priya Nair,Hyderabad,South,Anil Kumar,Smartphone,Electronics,1,23999,23999,Completed
+29,12-06-2026,Ananya Rao,Bengaluru,South,Sushma Rao,Phone Case,Accessories,2,499,998,Completed
+30,18-06-2026,Divya Menon,Bengaluru,South,Anil Kumar,Smartwatch,Electronics,2,12999,25998,Completed
