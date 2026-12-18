@@ -1,0 +1,31 @@
+sale_id,sale_date,customer_name,email,city,region,product,category,quantity,unit_price,amount,discount_pct,status
+1,05-01-2026,Aarav Sharma,aarav.s@mail.com,Bengaluru,South,Smartphone,Electronics,1,24999,24999,5,Completed
+2,09-01-2026,Meera Iyer,meera.i@mail.com,Chennai,South,Office Chair,Furniture,2,6500,13000,0,Completed
+3,14-01-2026,Karan Mehta,not provided,Mumbai,West,Headphones,Electronics,3,1999,5997,10,Completed
+4,20-01-2026,Ananya Rao,ananya.r@mail.com,Bengaluru,South,Notebook Pack,Stationery,10,150,1500,0,Completed
+5,27-01-2026,Rohit Verma,rohit.v@mail.com,Delhi,North,Laptop,Electronics,1,55000,55000,8,Pending
+6,02-02-2026,Priya Nair,priya.n@mail.com,Hyderabad,South,Study Table,Furniture,1,8200,8200,0,Completed
+7,06-02-2026,Arjun Reddy,not provided,Hyderabad,South,Smartphone,Electronics,2,22999,45998,5,Cancelled
+8,11-02-2026,Divya Menon,divya.m@mail.com,Bengaluru,South,Gel Pens,Stationery,25,40,1000,0,Completed
+9,15-02-2026,Aarav Sharma,aarav.s@mail.com,Bengaluru,South,Wireless Mouse,Electronics,2,899,1798,0,Completed
+10,19-02-2026,Sneha Kulkarni,sneha.k@mail.com,Pune,West,Bookshelf,Furniture,1,7400,7400,12,Returned
+11,25-02-2026,Vikram Singh,vikram.s@mail.com,Delhi,North,Smartwatch,Electronics,1,12999,12999,10,Completed
+12,03-03-2026,Meera Iyer,meera.i@mail.com,Chennai,South,Desk Lamp,Furniture,3,1200,3600,0,Completed
+13,08-03-2026,Karan Mehta,not provided,Mumbai,West,Smartphone,Electronics,1,24999,24999,0,Pending
+14,12-03-2026,Ananya Rao,ananya.r@mail.com,Bengaluru,South,Laptop,Electronics,1,58000,58000,10,Completed
+15,18-03-2026,Rahul Joshi,rahul.j@mail.com,Mumbai,West,Stapler,Stationery,5,120,600,0,Completed
+16,22-03-2026,Priya Nair,priya.n@mail.com,Hyderabad,South,Headphones,Electronics,2,2499,4998,5,Completed
+17,29-03-2026,Aditi Kapoor,aditi.k@mail.com,Delhi,North,Sofa Set,Furniture,1,32000,32000,15,Completed
+18,04-04-2026,Arjun Reddy,not provided,Hyderabad,South,Phone Case,Accessories,4,499,1996,0,Completed
+19,09-04-2026,Divya Menon,divya.m@mail.com,Bengaluru,South,Smartphone,Electronics,1,26999,26999,7,Completed
+20,15-04-2026,Vikram Singh,vikram.s@mail.com,Delhi,North,Notebook Pack,Stationery,6,150,900,0,Cancelled
+21,21-04-2026,Sneha Kulkarni,sneha.k@mail.com,Pune,West,Phone Case,Accessories,3,599,1797,0,Completed
+22,28-04-2026,Rohit Verma,rohit.v@mail.com,Delhi,North,Wireless Mouse,Electronics,4,999,3996,0,Completed
+23,03-05-2026,Aarav Sharma,aarav.s@mail.com,Bengaluru,South,Office Chair,Furniture,1,7200,7200,0,Pending
+24,10-05-2026,Meera Iyer,meera.i@mail.com,Chennai,South,Smartwatch,Electronics,1,13999,13999,10,Completed
+25,16-05-2026,Rahul Joshi,rahul.j@mail.com,Mumbai,West,Laptop,Electronics,1,61000,61000,0,Completed
+26,22-05-2026,Aditi Kapoor,aditi.k@mail.com,Delhi,North,Gel Pens,Stationery,12,40,480,0,Completed
+27,30-05-2026,Karan Mehta,not provided,Mumbai,West,Headphones,Electronics,1,1999,1999,0,Returned
+28,05-06-2026,Priya Nair,priya.n@mail.com,Hyderabad,South,Smartphone,Electronics,1,23999,23999,5,Completed
+29,12-06-2026,Ananya Rao,ananya.r@mail.com,Bengaluru,South,Phone Case,Accessories,2,499,998,0,Completed
+30,18-06-2026,Divya Menon,divya.m@mail.com,Bengaluru,South,Smartwatch,Electronics,2,12999,25998,10,Completed
