@@ -1,8 +1,4 @@
-// Power Query (M) pipeline: combine the 4 regional CSV files, clean them and add Year and Quarter.
-// How to use: Excel > Data > Get Data > From Other Sources > Blank Query > Home > Advanced Editor,
-// delete everything, paste this code, change the folder path in the Source step, then click Done.
-let
-    // 1. Read every file in the folder (change this path to where you saved csv_source)
+// 1. Read every file in the folder (change this path to where you saved csv_source)
     Source = Folder.Files("C:\Users\HP\Documents\excel-analysis\csv_source"),
 
     // 2. Keep only .csv files
