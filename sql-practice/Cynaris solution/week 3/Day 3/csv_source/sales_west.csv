@@ -1,0 +1,182 @@
+Order ID,Order Date,Region,Category,Product,Quantity,Unit Price,Discount %,Revenue,Profit
+ORD-0004,2025-01-06,West,Stationery,Stapler,6,213.0,15,1086.3,375.65
+ORD-0006,2025-01-09,West,Stationery,Gel Pens,2,64.0,15,108.8,42.37
+ORD-0026,2025-01-31,West,Furniture,Study Table,2,6220.0,0,12440.0,3369.02
+ORD-0032,2025-02-16,West,Furniture,Bookshelf,3,6320.0,0,18960.0,4552.46
+ORD-0033,2025-02-20,West,Electronics,Headphones,3,3560.0,0,10680.0,1511.22
+ORD-0041,2025-03-03,West,Stationery,Stapler,3,247.0,15,629.85,192.73
+ORD-0042,2025-03-03,West,Furniture,Bookshelf,2,6520.0,0,13040.0,2639.74
+ORD-0047,2025-03-09,West,Electronics,Laptop,3,49730.0,0,149190.0,17290.58
+ORD-0048,2025-03-10,West,Furniture,Study Table,2,8300.0,5,15770.0,3609.21
+ORD-0051,2025-03-11,West,Stationery,Notebook Pack,3,223.0,0,669.0,173.5
+ORD-0053,2025-03-12,West,Electronics,Headphones,2,2430.0,0,4860.0,1045.22
+ORD-0055,2025-03-14,West,Accessories,Phone Case,4,350.0,10,1260.0,450.2
+ORD-0056,2025-03-15,West,Electronics,Smartphone,1,28580.0,0,28580.0,5418.27
+ORD-0060,2025-03-17,West,Accessories,Phone Case,1,590.0,10,531.0,235.06
+ORD-0064,2025-03-22,West,Accessories,Wireless Mouse,2,620.0,0,1240.0,440.31
+ORD-0070,2025-03-26,West,Stationery,Stapler,3,121.0,10,326.7,113.76
+ORD-0075,2025-03-30,West,Stationery,Stapler,12,116.0,10,1252.8,487.7
+ORD-0076,2025-04-02,West,Accessories,Wireless Mouse,5,1390.0,10,6255.0,1938.66
+ORD-0080,2025-04-06,West,Stationery,Stapler,13,153.0,0,1989.0,746.1
+ORD-0081,2025-04-07,West,Stationery,Stapler,20,129.0,15,2193.0,860.68
+ORD-0087,2025-04-13,West,Stationery,Stapler,7,184.0,10,1159.2,323.09
+ORD-0088,2025-04-16,West,Electronics,Laptop,2,55190.0,0,110380.0,19235.54
+ORD-0090,2025-04-19,West,Furniture,Study Table,3,8710.0,10,23517.0,7015.69
+ORD-0091,2025-04-19,West,Electronics,Smartphone,2,25260.0,0,50520.0,6720.99
+ORD-0093,2025-04-20,West,Stationery,Gel Pens,4,81.0,5,307.8,113.06
+ORD-0103,2025-05-06,West,Stationery,Gel Pens,12,78.0,0,936.0,357.45
+ORD-0104,2025-05-07,West,Electronics,Laptop,1,45960.0,0,45960.0,10110.96
+ORD-0109,2025-05-16,West,Electronics,Headphones,1,3200.0,5,3040.0,609.09
+ORD-0114,2025-05-21,West,Accessories,Phone Case,1,350.0,0,350.0,107.68
+ORD-0115,2025-05-21,West,Electronics,Smartphone,3,18630.0,10,50301.0,6787.91
+ORD-0119,2025-05-24,West,Stationery,Gel Pens,19,88.0,0,1672.0,519.64
+ORD-0121,2025-05-30,West,Electronics,Laptop,2,47160.0,0,94320.0,18443.32
+ORD-0122,2025-05-30,West,Electronics,Headphones,2,2100.0,0,4200.0,825.05
+ORD-0125,2025-05-31,West,Electronics,Smartphone,1,28750.0,0,28750.0,3286.68
+ORD-0129,2025-06-08,West,Accessories,Wireless Mouse,5,910.0,15,3867.5,1689.06
+ORD-0130,2025-06-08,West,Electronics,Laptop,2,54020.0,0,108040.0,20786.05
+ORD-0137,2025-06-18,West,Electronics,Headphones,2,3500.0,0,7000.0,1280.45
+ORD-0139,2025-06-22,West,Furniture,Office Chair,1,7570.0,0,7570.0,1718.02
+ORD-0140,2025-06-22,West,Electronics,Headphones,3,3240.0,10,8748.0,878.4
+ORD-0147,2025-06-29,West,Stationery,Notebook Pack,14,273.0,15,3248.7,1291.39
+ORD-0151,2025-07-02,West,Electronics,Smartphone,1,22380.0,10,20142.0,3782.7
+ORD-0154,2025-07-06,West,Accessories,Phone Case,1,340.0,5,323.0,108.24
+ORD-0155,2025-07-06,West,Furniture,Office Chair,2,5720.0,10,10296.0,3009.98
+ORD-0162,2025-07-13,West,Stationery,Gel Pens,8,82.0,15,557.6,171.63
+ORD-0167,2025-07-15,West,Electronics,Headphones,1,1310.0,5,1244.5,231.64
+ORD-0170,2025-07-17,West,Furniture,Office Chair,3,5680.0,5,16188.0,3450.73
+ORD-0175,2025-07-26,West,Electronics,Laptop,3,46040.0,10,124308.0,26563.24
+ORD-0176,2025-07-27,West,Stationery,Gel Pens,8,66.0,10,475.2,144.59
+ORD-0183,2025-08-07,West,Electronics,Smartphone,3,26400.0,5,75240.0,8521.45
+ORD-0200,2025-08-23,West,Accessories,Power Bank,2,1750.0,0,3500.0,1115.76
+ORD-0204,2025-08-26,West,Electronics,Laptop,2,50290.0,0,100580.0,19034.22
+ORD-0213,2025-09-02,West,Stationery,Notebook Pack,6,180.0,0,1080.0,369.15
+ORD-0215,2025-09-03,West,Electronics,Headphones,2,2540.0,5,4826.0,667.2
+ORD-0216,2025-09-04,West,Accessories,Power Bank,2,1020.0,5,1938.0,845.57
+ORD-0221,2025-09-11,West,Accessories,Power Bank,1,970.0,5,921.5,276.6
+ORD-0224,2025-09-14,West,Accessories,Phone Case,5,300.0,0,1500.0,454.71
+ORD-0242,2025-10-02,West,Electronics,Smartphone,2,26670.0,15,45339.0,9380.6
+ORD-0243,2025-10-03,West,Electronics,Smartphone,3,16570.0,0,49710.0,6832.44
+ORD-0246,2025-10-07,West,Stationery,Stapler,10,205.0,0,2050.0,658.59
+ORD-0247,2025-10-08,West,Electronics,Headphones,1,3980.0,5,3781.0,662.59
+ORD-0252,2025-10-11,West,Electronics,Smartphone,1,29090.0,0,29090.0,6394.77
+ORD-0254,2025-10-11,West,Electronics,Smartphone,3,15370.0,0,46110.0,6469.38
+ORD-0256,2025-10-12,West,Electronics,Smartphone,1,29890.0,0,29890.0,3176.63
+ORD-0260,2025-10-17,West,Stationery,Gel Pens,2,71.0,0,142.0,44.29
+ORD-0267,2025-10-21,West,Stationery,Gel Pens,4,81.0,0,324.0,90.68
+ORD-0270,2025-10-22,West,Electronics,Laptop,1,45440.0,5,43168.0,9477.89
+ORD-0275,2025-10-27,West,Accessories,Wireless Mouse,2,1020.0,5,1938.0,742.06
+ORD-0277,2025-10-27,West,Electronics,Smartphone,2,18440.0,5,35036.0,5430.83
+ORD-0282,2025-11-02,West,Electronics,Laptop,3,44730.0,0,134190.0,17172.89
+ORD-0283,2025-11-02,West,Electronics,Laptop,2,35370.0,0,70740.0,11609.32
+ORD-0292,2025-11-07,West,Electronics,Smartphone,1,25770.0,0,25770.0,5469.72
+ORD-0293,2025-11-07,West,Accessories,Wireless Mouse,3,1260.0,0,3780.0,1374.97
+ORD-0301,2025-11-13,West,Furniture,Office Chair,3,8350.0,0,25050.0,7493.06
+ORD-0307,2025-11-15,West,Stationery,Stapler,6,220.0,0,1320.0,390.05
+ORD-0309,2025-11-16,West,Stationery,Gel Pens,8,66.0,0,528.0,192.7
+ORD-0313,2025-11-20,West,Electronics,Laptop,2,49970.0,10,89946.0,10150.36
+ORD-0318,2025-11-23,West,Stationery,Gel Pens,18,70.0,10,1134.0,449.78
+ORD-0319,2025-11-24,West,Stationery,Notebook Pack,6,131.0,10,707.4,277.45
+ORD-0327,2025-12-01,West,Electronics,Laptop,3,62690.0,0,188070.0,39665.01
+ORD-0330,2025-12-02,West,Electronics,Laptop,2,53700.0,0,107400.0,18859.0
+ORD-0333,2025-12-06,West,Electronics,Smartphone,2,15320.0,5,29108.0,4314.31
+ORD-0337,2025-12-10,West,Accessories,Wireless Mouse,1,990.0,10,891.0,373.04
+ORD-0339,2025-12-11,West,Electronics,Laptop,2,59280.0,15,100776.0,15642.43
+ORD-0347,2025-12-19,West,Accessories,Wireless Mouse,3,840.0,0,2520.0,940.98
+ORD-0348,2025-12-19,West,Stationery,Gel Pens,6,52.0,5,296.4,102.71
+ORD-0351,2025-12-20,West,Accessories,Wireless Mouse,3,900.0,10,2430.0,1032.01
+ORD-0358,2025-12-24,West,Accessories,Phone Case,5,520.0,10,2340.0,777.22
+ORD-0360,2025-12-24,West,Stationery,Gel Pens,20,87.0,0,1740.0,645.8
+ORD-0371,2025-12-30,West,Stationery,Stapler,16,125.0,5,1900.0,750.72
+ORD-0374,2025-12-31,West,Electronics,Laptop,1,58890.0,0,58890.0,6706.69
+ORD-0378,2026-01-05,West,Electronics,Laptop,3,55090.0,10,148743.0,17674.01
+ORD-0383,2026-01-07,West,Furniture,Bookshelf,2,8690.0,0,17380.0,4889.07
+ORD-0384,2026-01-08,West,Electronics,Headphones,3,2920.0,0,8760.0,1306.05
+ORD-0386,2026-01-09,West,Stationery,Gel Pens,8,68.0,15,462.4,151.49
+ORD-0391,2026-01-15,West,Electronics,Headphones,2,3240.0,0,6480.0,1419.74
+ORD-0392,2026-01-15,West,Stationery,Notebook Pack,5,257.0,0,1285.0,471.9
+ORD-0397,2026-01-18,West,Accessories,Wireless Mouse,4,1010.0,5,3838.0,1104.74
+ORD-0401,2026-01-21,West,Stationery,Notebook Pack,5,200.0,5,950.0,296.15
+ORD-0402,2026-01-22,West,Furniture,Bookshelf,2,4650.0,0,9300.0,2420.53
+ORD-0413,2026-02-05,West,Furniture,Bookshelf,2,4920.0,0,9840.0,2455.69
+ORD-0425,2026-02-19,West,Stationery,Stapler,13,221.0,0,2873.0,956.18
+ORD-0426,2026-02-19,West,Accessories,Wireless Mouse,2,1300.0,0,2600.0,857.36
+ORD-0431,2026-02-25,West,Stationery,Gel Pens,18,69.0,10,1117.8,419.65
+ORD-0435,2026-03-03,West,Accessories,Power Bank,2,2290.0,15,3893.0,1415.17
+ORD-0437,2026-03-03,West,Accessories,Power Bank,3,1680.0,0,5040.0,2169.16
+ORD-0439,2026-03-04,West,Furniture,Bookshelf,1,4640.0,0,4640.0,1222.42
+ORD-0440,2026-03-05,West,Stationery,Stapler,3,184.0,10,496.8,127.42
+ORD-0444,2026-03-09,West,Accessories,Wireless Mouse,1,1050.0,10,945.0,312.74
+ORD-0447,2026-03-11,West,Stationery,Notebook Pack,13,254.0,0,3302.0,1146.62
+ORD-0449,2026-03-12,West,Electronics,Laptop,1,56540.0,0,56540.0,9344.64
+ORD-0451,2026-03-14,West,Stationery,Gel Pens,3,87.0,15,221.85,67.71
+ORD-0457,2026-03-19,West,Furniture,Study Table,1,9460.0,10,8514.0,2420.35
+ORD-0458,2026-03-19,West,Stationery,Stapler,11,226.0,15,2113.1,687.07
+ORD-0459,2026-03-19,West,Stationery,Gel Pens,3,70.0,10,189.0,69.64
+ORD-0460,2026-03-19,West,Accessories,Phone Case,5,380.0,5,1805.0,688.72
+ORD-0464,2026-03-22,West,Stationery,Notebook Pack,6,166.0,0,996.0,328.09
+ORD-0466,2026-03-23,West,Electronics,Laptop,1,36080.0,0,36080.0,5374.73
+ORD-0468,2026-03-24,West,Electronics,Smartphone,2,15480.0,0,30960.0,3975.27
+ORD-0474,2026-03-26,West,Stationery,Gel Pens,20,36.0,5,684.0,236.07
+ORD-0484,2026-04-07,West,Electronics,Headphones,2,2970.0,0,5940.0,1077.54
+ORD-0486,2026-04-11,West,Electronics,Headphones,3,3940.0,0,11820.0,1288.26
+ORD-0493,2026-04-19,West,Stationery,Notebook Pack,16,223.0,5,3389.6,1205.71
+ORD-0507,2026-05-05,West,Accessories,Phone Case,2,780.0,5,1482.0,437.05
+ORD-0526,2026-05-22,West,Electronics,Smartphone,1,15130.0,0,15130.0,2055.25
+ORD-0529,2026-05-25,West,Accessories,Power Bank,4,2220.0,15,7548.0,2753.19
+ORD-0536,2026-06-06,West,Stationery,Stapler,12,242.0,10,2613.6,959.12
+ORD-0537,2026-06-07,West,Electronics,Smartphone,2,24940.0,0,49880.0,5622.73
+ORD-0538,2026-06-08,West,Electronics,Headphones,2,1060.0,5,2014.0,296.85
+ORD-0543,2026-06-14,West,Furniture,Bookshelf,1,6920.0,5,6574.0,1755.28
+ORD-0544,2026-06-15,West,Electronics,Laptop,2,38400.0,10,69120.0,10593.65
+ORD-0546,2026-06-15,West,Electronics,Laptop,3,38950.0,0,116850.0,21678.0
+ORD-0547,2026-06-16,West,Furniture,Bookshelf,2,8450.0,0,16900.0,4814.04
+ORD-0553,2026-06-22,West,Stationery,Stapler,8,211.0,5,1603.6,613.92
+ORD-0557,2026-06-25,West,Electronics,Headphones,1,1350.0,10,1215.0,223.96
+ORD-0558,2026-06-26,West,Accessories,Power Bank,1,1370.0,10,1233.0,403.78
+ORD-0562,2026-07-02,West,Electronics,Smartphone,1,20410.0,0,20410.0,3336.98
+ORD-0581,2026-07-18,West,Accessories,Power Bank,2,1380.0,10,2484.0,1010.57
+ORD-0585,2026-07-22,West,Furniture,Study Table,1,10990.0,5,10440.5,3119.32
+ORD-0599,2026-08-02,West,Accessories,Power Bank,5,1330.0,0,6650.0,2840.75
+ORD-0605,2026-08-08,West,Stationery,Gel Pens,12,78.0,0,936.0,234.79
+ORD-0609,2026-08-10,West,Stationery,Notebook Pack,8,135.0,0,1080.0,383.32
+ORD-0614,2026-08-14,West,Electronics,Headphones,2,1850.0,10,3330.0,398.49
+ORD-0617,2026-08-16,West,Electronics,Smartphone,2,19880.0,10,35784.0,3683.33
+ORD-0622,2026-08-20,West,Electronics,Smartphone,1,25420.0,0,25420.0,4175.01
+ORD-0625,2026-08-22,West,Furniture,Study Table,1,9060.0,10,8154.0,1834.04
+ORD-0637,2026-09-05,West,Accessories,Wireless Mouse,3,640.0,0,1920.0,707.44
+ORD-0639,2026-09-05,West,Furniture,Study Table,1,10180.0,0,10180.0,1944.88
+ORD-0648,2026-09-15,West,Electronics,Smartphone,1,19540.0,10,17586.0,2440.66
+ORD-0651,2026-09-16,West,Accessories,Wireless Mouse,1,1060.0,15,901.0,378.19
+ORD-0653,2026-09-17,West,Furniture,Office Chair,3,7950.0,0,23850.0,5787.84
+ORD-0657,2026-09-24,West,Accessories,Phone Case,2,780.0,0,1560.0,615.17
+ORD-0659,2026-09-26,West,Electronics,Laptop,1,56750.0,0,56750.0,9196.44
+ORD-0661,2026-09-27,West,Accessories,Power Bank,1,1270.0,10,1143.0,434.99
+ORD-0664,2026-09-28,West,Accessories,Power Bank,1,2060.0,0,2060.0,733.55
+ORD-0671,2026-10-04,West,Accessories,Phone Case,5,630.0,0,3150.0,1188.54
+ORD-0672,2026-10-06,West,Electronics,Smartphone,3,21090.0,5,60106.5,8030.78
+ORD-0675,2026-10-08,West,Electronics,Laptop,1,47540.0,0,47540.0,9225.39
+ORD-0676,2026-10-09,West,Accessories,Power Bank,3,2150.0,10,5805.0,2172.65
+ORD-0681,2026-10-14,West,Accessories,Phone Case,4,370.0,10,1332.0,475.53
+ORD-0685,2026-10-17,West,Furniture,Bookshelf,2,4130.0,0,8260.0,1526.16
+ORD-0689,2026-10-19,West,Electronics,Laptop,3,60490.0,0,181470.0,32536.84
+ORD-0690,2026-10-19,West,Accessories,Power Bank,2,1730.0,10,3114.0,1167.02
+ORD-0692,2026-10-20,West,Stationery,Gel Pens,7,85.0,0,595.0,173.15
+ORD-0696,2026-10-22,West,Electronics,Laptop,1,64880.0,0,64880.0,13306.17
+ORD-0698,2026-10-24,West,Electronics,Headphones,1,1510.0,5,1434.5,196.27
+ORD-0699,2026-10-24,West,Accessories,Phone Case,5,540.0,10,2430.0,1020.87
+ORD-0702,2026-10-26,West,Accessories,Wireless Mouse,4,1390.0,5,5282.0,1915.96
+ORD-0703,2026-10-26,West,Electronics,Headphones,1,1500.0,0,1500.0,307.18
+ORD-0714,2026-11-03,West,Electronics,Laptop,2,52210.0,15,88757.0,13847.9
+ORD-0718,2026-11-04,West,Furniture,Office Chair,2,6980.0,5,13262.0,3153.1
+ORD-0731,2026-11-11,West,Stationery,Gel Pens,10,86.0,0,860.0,259.37
+ORD-0735,2026-11-14,West,Accessories,Wireless Mouse,5,920.0,0,4600.0,1895.28
+ORD-0738,2026-11-15,West,Stationery,Notebook Pack,16,219.0,5,3328.8,1206.35
+ORD-0742,2026-11-16,West,Accessories,Phone Case,5,350.0,5,1662.5,652.77
+ORD-0746,2026-11-18,West,Electronics,Smartphone,3,22530.0,15,57451.5,9363.91
+ORD-0755,2026-11-24,West,Electronics,Smartphone,1,23610.0,10,21249.0,4285.78
+ORD-0774,2026-12-04,West,Stationery,Notebook Pack,3,185.0,0,555.0,216.14
+ORD-0777,2026-12-07,West,Electronics,Headphones,1,1430.0,10,1287.0,282.85
+ORD-0791,2026-12-17,West,Furniture,Bookshelf,3,8770.0,0,26310.0,6927.13
+ORD-0792,2026-12-17,West,Electronics,Laptop,3,61410.0,0,184230.0,37684.38
+ORD-0800,2026-12-21,West,Accessories,Power Bank,4,1970.0,10,7092.0,2810.16

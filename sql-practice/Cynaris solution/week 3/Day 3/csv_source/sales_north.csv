@@ -1,0 +1,191 @@
+Order ID,Order Date,Region,Category,Product,Quantity,Unit Price,Discount %,Revenue,Profit
+ORD-0001,2025-01-02,North,Stationery,Notebook Pack,2,157.0,15,266.9,72.45
+ORD-0002,2025-01-02,North,Stationery,Gel Pens,9,83.0,0,747.0,269.26
+ORD-0003,2025-01-04,North,Accessories,Wireless Mouse,4,930.0,15,3162.0,1316.75
+ORD-0007,2025-01-10,North,Electronics,Headphones,1,1810.0,0,1810.0,223.07
+ORD-0017,2025-01-22,North,Accessories,Power Bank,3,2440.0,0,7320.0,2345.37
+ORD-0018,2025-01-23,North,Furniture,Office Chair,3,8180.0,0,24540.0,5090.91
+ORD-0022,2025-01-27,North,Electronics,Smartphone,2,18840.0,5,35796.0,7240.5
+ORD-0024,2025-01-29,North,Accessories,Phone Case,5,610.0,0,3050.0,909.49
+ORD-0028,2025-02-09,North,Stationery,Notebook Pack,8,197.0,0,1576.0,495.32
+ORD-0039,2025-02-26,North,Stationery,Gel Pens,9,47.0,10,380.7,150.63
+ORD-0040,2025-02-28,North,Stationery,Gel Pens,18,66.0,0,1188.0,447.71
+ORD-0045,2025-03-09,North,Stationery,Notebook Pack,7,200.0,0,1400.0,354.99
+ORD-0058,2025-03-16,North,Stationery,Stapler,13,137.0,0,1781.0,663.05
+ORD-0061,2025-03-19,North,Stationery,Stapler,14,243.0,0,3402.0,1164.6
+ORD-0062,2025-03-20,North,Stationery,Stapler,8,188.0,0,1504.0,391.78
+ORD-0065,2025-03-22,North,Accessories,Phone Case,3,350.0,0,1050.0,423.41
+ORD-0067,2025-03-23,North,Electronics,Headphones,2,2780.0,5,5282.0,722.41
+ORD-0071,2025-03-26,North,Electronics,Headphones,3,3550.0,5,10117.5,1460.56
+ORD-0072,2025-03-28,North,Electronics,Laptop,2,55890.0,0,111780.0,21284.1
+ORD-0073,2025-03-29,North,Accessories,Wireless Mouse,4,670.0,0,2680.0,804.39
+ORD-0078,2025-04-04,North,Electronics,Laptop,3,39870.0,0,119610.0,12840.84
+ORD-0082,2025-04-08,North,Accessories,Wireless Mouse,3,1310.0,0,3930.0,1648.16
+ORD-0084,2025-04-10,North,Electronics,Smartphone,1,25730.0,10,23157.0,4640.36
+ORD-0089,2025-04-18,North,Stationery,Gel Pens,5,52.0,0,260.0,85.95
+ORD-0092,2025-04-19,North,Electronics,Headphones,3,1050.0,5,2992.5,656.14
+ORD-0095,2025-04-23,North,Electronics,Headphones,1,1220.0,0,1220.0,249.48
+ORD-0096,2025-04-24,North,Stationery,Stapler,9,178.0,15,1361.7,420.4
+ORD-0098,2025-04-27,North,Furniture,Bookshelf,2,7690.0,0,15380.0,4011.87
+ORD-0099,2025-05-03,North,Accessories,Phone Case,4,770.0,5,2926.0,873.79
+ORD-0100,2025-05-03,North,Accessories,Power Bank,2,1180.0,5,2242.0,673.57
+ORD-0101,2025-05-03,North,Electronics,Laptop,2,35230.0,10,63414.0,8179.28
+ORD-0113,2025-05-18,North,Furniture,Office Chair,1,7190.0,0,7190.0,1933.98
+ORD-0120,2025-05-30,North,Accessories,Power Bank,1,2080.0,10,1872.0,807.33
+ORD-0126,2025-06-03,North,Accessories,Power Bank,5,1590.0,0,7950.0,2537.59
+ORD-0132,2025-06-12,North,Furniture,Bookshelf,1,6050.0,0,6050.0,1150.17
+ORD-0136,2025-06-18,North,Furniture,Study Table,2,10710.0,15,18207.0,5527.24
+ORD-0138,2025-06-20,North,Accessories,Power Bank,4,1350.0,10,4860.0,2139.49
+ORD-0141,2025-06-23,North,Electronics,Headphones,3,2790.0,15,7114.5,1043.03
+ORD-0143,2025-06-25,North,Stationery,Gel Pens,11,64.0,0,704.0,276.3
+ORD-0157,2025-07-09,North,Accessories,Power Bank,5,1860.0,10,8370.0,2607.47
+ORD-0161,2025-07-12,North,Furniture,Office Chair,3,5810.0,10,15687.0,4502.74
+ORD-0166,2025-07-14,North,Stationery,Stapler,15,211.0,0,3165.0,1183.59
+ORD-0172,2025-07-19,North,Accessories,Power Bank,1,1330.0,0,1330.0,413.51
+ORD-0173,2025-07-21,North,Stationery,Stapler,1,192.0,10,172.8,50.35
+ORD-0180,2025-08-04,North,Accessories,Phone Case,2,870.0,0,1740.0,683.62
+ORD-0182,2025-08-06,North,Furniture,Study Table,3,8000.0,0,24000.0,6405.88
+ORD-0186,2025-08-10,North,Furniture,Bookshelf,3,4440.0,0,13320.0,2631.5
+ORD-0190,2025-08-15,North,Stationery,Notebook Pack,2,192.0,5,364.8,95.08
+ORD-0193,2025-08-19,North,Stationery,Notebook Pack,6,243.0,5,1385.1,408.47
+ORD-0194,2025-08-20,North,Electronics,Laptop,2,37630.0,10,67734.0,14207.73
+ORD-0196,2025-08-21,North,Electronics,Smartphone,1,24980.0,0,24980.0,4302.07
+ORD-0197,2025-08-22,North,Stationery,Stapler,1,184.0,10,165.6,52.16
+ORD-0201,2025-08-23,North,Electronics,Headphones,3,2460.0,10,6642.0,1260.2
+ORD-0203,2025-08-25,North,Electronics,Smartphone,1,29460.0,0,29460.0,3125.25
+ORD-0205,2025-08-26,North,Electronics,Laptop,1,47850.0,0,47850.0,7707.95
+ORD-0211,2025-08-31,North,Stationery,Stapler,5,190.0,0,950.0,296.2
+ORD-0217,2025-09-05,North,Electronics,Laptop,1,35530.0,10,31977.0,5247.12
+ORD-0219,2025-09-07,North,Electronics,Headphones,1,1100.0,10,990.0,188.51
+ORD-0227,2025-09-16,North,Electronics,Laptop,1,59610.0,0,59610.0,11997.7
+ORD-0230,2025-09-18,North,Electronics,Laptop,3,50810.0,5,144808.5,15023.84
+ORD-0232,2025-09-19,North,Electronics,Smartphone,2,16530.0,0,33060.0,5081.25
+ORD-0234,2025-09-22,North,Accessories,Phone Case,2,320.0,0,640.0,227.38
+ORD-0236,2025-09-27,North,Stationery,Gel Pens,18,75.0,0,1350.0,345.05
+ORD-0239,2025-09-30,North,Electronics,Smartphone,2,26290.0,10,47322.0,5000.04
+ORD-0244,2025-10-05,North,Electronics,Smartphone,3,20750.0,0,62250.0,10248.67
+ORD-0257,2025-10-13,North,Electronics,Smartphone,3,17530.0,5,49960.5,9062.52
+ORD-0258,2025-10-14,North,Electronics,Laptop,3,63480.0,0,190440.0,26888.22
+ORD-0263,2025-10-18,North,Electronics,Laptop,3,54760.0,0,164280.0,27822.51
+ORD-0264,2025-10-19,North,Furniture,Bookshelf,3,8360.0,0,25080.0,6460.51
+ORD-0265,2025-10-20,North,Electronics,Laptop,1,56440.0,5,53618.0,5936.16
+ORD-0274,2025-10-27,North,Accessories,Power Bank,4,2320.0,10,8352.0,2863.31
+ORD-0286,2025-11-05,North,Accessories,Phone Case,2,820.0,15,1394.0,538.19
+ORD-0290,2025-11-06,North,Electronics,Headphones,2,1040.0,5,1976.0,275.75
+ORD-0299,2025-11-12,North,Accessories,Wireless Mouse,3,890.0,0,2670.0,992.54
+ORD-0302,2025-11-14,North,Furniture,Study Table,1,8370.0,0,8370.0,1862.97
+ORD-0305,2025-11-14,North,Electronics,Laptop,3,51000.0,0,153000.0,33341.23
+ORD-0306,2025-11-15,North,Furniture,Study Table,1,9460.0,10,8514.0,1945.05
+ORD-0314,2025-11-21,North,Electronics,Headphones,2,1560.0,5,2964.0,526.5
+ORD-0315,2025-11-22,North,Electronics,Laptop,1,54480.0,0,54480.0,7895.46
+ORD-0320,2025-11-24,North,Electronics,Laptop,2,41630.0,5,79097.0,8586.75
+ORD-0321,2025-11-24,North,Electronics,Smartphone,3,24230.0,10,65421.0,9449.15
+ORD-0329,2025-12-02,North,Electronics,Smartphone,1,20800.0,0,20800.0,3198.09
+ORD-0334,2025-12-08,North,Electronics,Headphones,3,2170.0,5,6184.5,1185.35
+ORD-0338,2025-12-11,North,Stationery,Gel Pens,15,56.0,10,756.0,203.73
+ORD-0345,2025-12-15,North,Accessories,Wireless Mouse,5,870.0,0,4350.0,1475.35
+ORD-0346,2025-12-19,North,Furniture,Bookshelf,1,5470.0,0,5470.0,1074.95
+ORD-0350,2025-12-20,North,Stationery,Gel Pens,11,64.0,15,598.4,171.81
+ORD-0352,2025-12-20,North,Furniture,Study Table,3,7240.0,0,21720.0,5674.91
+ORD-0353,2025-12-22,North,Furniture,Bookshelf,1,8190.0,10,7371.0,1831.69
+ORD-0355,2025-12-23,North,Electronics,Laptop,1,46930.0,0,46930.0,9955.42
+ORD-0370,2025-12-29,North,Electronics,Laptop,1,55540.0,0,55540.0,11209.62
+ORD-0372,2025-12-30,North,Accessories,Wireless Mouse,2,650.0,5,1235.0,390.85
+ORD-0375,2025-12-31,North,Accessories,Power Bank,4,1120.0,0,4480.0,1973.58
+ORD-0377,2026-01-04,North,Electronics,Smartphone,1,25330.0,15,21530.5,3081.75
+ORD-0382,2026-01-06,North,Electronics,Smartphone,3,18070.0,0,54210.0,8305.47
+ORD-0385,2026-01-08,North,Furniture,Study Table,2,10150.0,0,20300.0,4538.76
+ORD-0388,2026-01-11,North,Electronics,Headphones,1,2790.0,0,2790.0,451.15
+ORD-0389,2026-01-12,North,Furniture,Office Chair,3,8890.0,5,25336.5,7787.97
+ORD-0393,2026-01-15,North,Electronics,Laptop,1,46200.0,5,43890.0,7481.15
+ORD-0396,2026-01-18,North,Electronics,Headphones,2,1730.0,5,3287.0,506.1
+ORD-0404,2026-01-25,North,Stationery,Stapler,9,249.0,0,2241.0,577.05
+ORD-0406,2026-01-28,North,Accessories,Phone Case,1,510.0,0,510.0,204.94
+ORD-0408,2026-01-30,North,Electronics,Smartphone,1,24050.0,5,22847.5,4404.48
+ORD-0410,2026-02-01,North,Accessories,Power Bank,3,990.0,15,2524.5,1111.63
+ORD-0423,2026-02-18,North,Accessories,Phone Case,1,710.0,10,639.0,237.25
+ORD-0427,2026-02-22,North,Electronics,Smartphone,3,24300.0,10,65610.0,9359.53
+ORD-0429,2026-02-23,North,Electronics,Laptop,2,60930.0,0,121860.0,20149.7
+ORD-0434,2026-03-01,North,Electronics,Laptop,2,59940.0,5,113886.0,19455.48
+ORD-0441,2026-03-07,North,Stationery,Stapler,5,219.0,5,1040.25,358.44
+ORD-0442,2026-03-08,North,Electronics,Headphones,3,2190.0,0,6570.0,1333.53
+ORD-0450,2026-03-14,North,Accessories,Wireless Mouse,1,880.0,5,836.0,235.99
+ORD-0454,2026-03-16,North,Electronics,Laptop,3,43570.0,10,117639.0,19422.1
+ORD-0462,2026-03-21,North,Accessories,Wireless Mouse,3,870.0,0,2610.0,1132.06
+ORD-0467,2026-03-24,North,Electronics,Laptop,3,62190.0,5,177241.5,21760.16
+ORD-0469,2026-03-25,North,Electronics,Headphones,2,3640.0,0,7280.0,1416.39
+ORD-0471,2026-03-25,North,Electronics,Laptop,1,53720.0,15,45662.0,8542.85
+ORD-0476,2026-03-29,North,Electronics,Headphones,1,1220.0,10,1098.0,152.86
+ORD-0480,2026-04-02,North,Stationery,Gel Pens,1,65.0,0,65.0,16.64
+ORD-0482,2026-04-05,North,Accessories,Wireless Mouse,3,1120.0,5,3192.0,1009.91
+ORD-0483,2026-04-06,North,Stationery,Gel Pens,17,84.0,5,1356.6,368.06
+ORD-0485,2026-04-08,North,Furniture,Bookshelf,2,7050.0,10,12690.0,4058.78
+ORD-0487,2026-04-11,North,Electronics,Laptop,2,53800.0,5,102220.0,12747.03
+ORD-0489,2026-04-15,North,Furniture,Bookshelf,1,7380.0,0,7380.0,1887.58
+ORD-0495,2026-04-20,North,Accessories,Phone Case,2,640.0,15,1088.0,324.79
+ORD-0496,2026-04-20,North,Electronics,Laptop,2,62230.0,0,124460.0,19086.51
+ORD-0498,2026-04-22,North,Stationery,Stapler,17,167.0,15,2413.15,692.91
+ORD-0499,2026-04-24,North,Electronics,Smartphone,3,20550.0,0,61650.0,7196.23
+ORD-0513,2026-05-09,North,Furniture,Office Chair,3,7130.0,0,21390.0,6206.41
+ORD-0515,2026-05-10,North,Stationery,Stapler,8,221.0,10,1591.2,475.96
+ORD-0519,2026-05-16,North,Stationery,Notebook Pack,2,247.0,10,444.6,145.61
+ORD-0524,2026-05-20,North,Electronics,Headphones,1,3490.0,10,3141.0,375.72
+ORD-0534,2026-05-31,North,Electronics,Laptop,3,63330.0,0,189990.0,23276.88
+ORD-0545,2026-06-15,North,Electronics,Headphones,2,3320.0,5,6308.0,1236.53
+ORD-0556,2026-06-24,North,Electronics,Laptop,1,51380.0,0,51380.0,9567.86
+ORD-0559,2026-06-28,North,Electronics,Headphones,2,2430.0,0,4860.0,1034.27
+ORD-0560,2026-06-29,North,Stationery,Gel Pens,18,66.0,0,1188.0,471.8
+ORD-0561,2026-06-29,North,Stationery,Notebook Pack,18,243.0,0,4374.0,1720.44
+ORD-0565,2026-07-05,North,Stationery,Stapler,19,206.0,5,3718.3,1428.52
+ORD-0572,2026-07-12,North,Furniture,Bookshelf,3,7830.0,0,23490.0,4593.02
+ORD-0574,2026-07-13,North,Electronics,Headphones,1,3580.0,0,3580.0,667.97
+ORD-0577,2026-07-15,North,Stationery,Stapler,11,194.0,0,2134.0,664.46
+ORD-0578,2026-07-15,North,Furniture,Office Chair,1,5140.0,5,4883.0,1291.92
+ORD-0582,2026-07-19,North,Electronics,Smartphone,2,25150.0,15,42755.0,7126.23
+ORD-0588,2026-07-24,North,Accessories,Wireless Mouse,4,1400.0,0,5600.0,2454.84
+ORD-0590,2026-07-25,North,Electronics,Smartphone,3,24620.0,10,66474.0,12324.81
+ORD-0592,2026-07-26,North,Electronics,Headphones,3,2420.0,0,7260.0,1100.93
+ORD-0596,2026-07-30,North,Furniture,Office Chair,1,7990.0,10,7191.0,1519.05
+ORD-0598,2026-08-02,North,Electronics,Laptop,1,39930.0,0,39930.0,6705.98
+ORD-0600,2026-08-02,North,Electronics,Laptop,2,47380.0,15,80546.0,14279.93
+ORD-0601,2026-08-05,North,Stationery,Gel Pens,19,47.0,0,893.0,339.42
+ORD-0603,2026-08-06,North,Stationery,Stapler,9,134.0,10,1085.4,285.84
+ORD-0615,2026-08-15,North,Electronics,Laptop,2,46620.0,0,93240.0,15055.96
+ORD-0623,2026-08-20,North,Accessories,Phone Case,3,380.0,0,1140.0,510.2
+ORD-0627,2026-08-23,North,Furniture,Study Table,1,8040.0,0,8040.0,1462.59
+ORD-0633,2026-08-31,North,Electronics,Laptop,1,53560.0,15,45526.0,9602.47
+ORD-0645,2026-09-13,North,Furniture,Bookshelf,1,8160.0,10,7344.0,1337.31
+ORD-0646,2026-09-15,North,Electronics,Headphones,3,1120.0,10,3024.0,519.15
+ORD-0650,2026-09-16,North,Furniture,Office Chair,3,8120.0,10,21924.0,5112.66
+ORD-0652,2026-09-17,North,Furniture,Office Chair,2,7250.0,5,13775.0,2626.57
+ORD-0663,2026-09-27,North,Stationery,Gel Pens,9,49.0,5,418.95,147.24
+ORD-0665,2026-09-28,North,Electronics,Headphones,3,1910.0,0,5730.0,834.07
+ORD-0679,2026-10-11,North,Stationery,Stapler,4,208.0,0,832.0,269.57
+ORD-0691,2026-10-20,North,Stationery,Gel Pens,3,85.0,0,255.0,75.64
+ORD-0694,2026-10-21,North,Electronics,Laptop,3,62160.0,5,177156.0,38267.53
+ORD-0700,2026-10-24,North,Stationery,Gel Pens,19,43.0,5,776.15,248.43
+ORD-0705,2026-10-27,North,Stationery,Gel Pens,18,41.0,0,738.0,260.18
+ORD-0707,2026-10-28,North,Electronics,Laptop,3,62580.0,5,178353.0,29041.43
+ORD-0709,2026-10-28,North,Furniture,Office Chair,2,8710.0,5,16549.0,4404.89
+ORD-0724,2026-11-09,North,Electronics,Laptop,2,62720.0,0,125440.0,20593.5
+ORD-0725,2026-11-09,North,Furniture,Office Chair,2,7480.0,0,14960.0,3641.16
+ORD-0726,2026-11-09,North,Stationery,Stapler,19,238.0,0,4522.0,1335.91
+ORD-0728,2026-11-10,North,Furniture,Bookshelf,1,7030.0,0,7030.0,1998.66
+ORD-0733,2026-11-12,North,Furniture,Bookshelf,1,7810.0,15,6638.5,1846.6
+ORD-0739,2026-11-15,North,Accessories,Phone Case,5,630.0,15,2677.5,1051.27
+ORD-0744,2026-11-17,North,Accessories,Phone Case,1,900.0,5,855.0,384.46
+ORD-0754,2026-11-22,North,Accessories,Wireless Mouse,3,1430.0,0,4290.0,1527.63
+ORD-0759,2026-11-26,North,Furniture,Study Table,3,10780.0,0,32340.0,7032.12
+ORD-0762,2026-11-29,North,Stationery,Notebook Pack,3,126.0,15,321.3,111.95
+ORD-0764,2026-12-01,North,Electronics,Laptop,2,63680.0,5,120992.0,25347.44
+ORD-0766,2026-12-01,North,Electronics,Headphones,2,3850.0,10,6930.0,897.19
+ORD-0769,2026-12-02,North,Stationery,Stapler,16,194.0,0,3104.0,1222.18
+ORD-0771,2026-12-03,North,Electronics,Laptop,1,62830.0,5,59688.5,12321.38
+ORD-0775,2026-12-05,North,Stationery,Stapler,2,159.0,0,318.0,113.5
+ORD-0781,2026-12-10,North,Furniture,Study Table,3,7710.0,5,21973.5,4001.26
+ORD-0782,2026-12-11,North,Furniture,Bookshelf,1,8720.0,10,7848.0,2499.93
+ORD-0783,2026-12-11,North,Furniture,Study Table,1,9070.0,5,8616.5,1889.09
+ORD-0787,2026-12-13,North,Accessories,Power Bank,1,1460.0,15,1241.0,418.06
+ORD-0794,2026-12-18,North,Accessories,Wireless Mouse,5,1330.0,15,5652.5,1792.91
+ORD-0796,2026-12-19,North,Electronics,Smartphone,3,17410.0,5,49618.5,9201.81
+ORD-0797,2026-12-21,North,Furniture,Study Table,2,7170.0,10,12906.0,3649.24
