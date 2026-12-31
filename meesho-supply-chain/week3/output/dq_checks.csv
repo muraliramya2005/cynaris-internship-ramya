@@ -1,0 +1,14 @@
+check,rows_failing,result
+No missing values,0,PASS
+No duplicate rows,0,PASS
+po_id is unique,0,PASS
+IDs follow the expected format,0,PASS
+Dates are valid,0,PASS
+Promised date is not before order date,0,PASS
+Delivery is not before order date,0,PASS
+Quantities are positive,0,PASS
+Received is not more than ordered,0,PASS
+Defects are not more than received,0,PASS
+on_time flag matches the dates,0,PASS
+in_full flag matches the quantities,0,PASS
+otif flag = on_time x in_full,0,PASS

@@ -1,0 +1,15 @@
+metric,value
+orders,9000
+suppliers,40
+categories,6
+first_order_date,2025-06-01
+last_order_date,2026-11-15
+otif_pct,72.31
+on_time_pct,79.09
+in_full_pct,90.23
+defect_rate_pct,1.88
+avg_lead_time_days,8.32
+avg_days_late,-1.68
+std_days_late,2.68
+orders_late,1882
+orders_short,879

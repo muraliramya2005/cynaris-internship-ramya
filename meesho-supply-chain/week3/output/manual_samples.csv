@@ -1,0 +1,4 @@
+sample_type,po_id,supplier_id,committed_delivery_date,actual_delivery_date,days_late,ordered_qty,received_qty,on_time_calc,in_full_calc,otif_calc,otif,matches_file_otif
+Pass (on time and in full),PO0001,SUP0021,28-04-2026,23-04-2026,-5,224,224,1,1,1,1,YES
+Fail: late only,PO0008,SUP0015,19-01-2026,21-01-2026,2,1168,1168,0,1,0,0,YES
+Fail: short only,PO0011,SUP0035,20-12-2025,19-12-2025,-1,1363,885,1,0,0,0,YES

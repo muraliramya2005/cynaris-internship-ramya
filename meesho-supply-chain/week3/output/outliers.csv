@@ -1,0 +1,6 @@
+column,lower_limit,upper_limit,outliers,action
+ordered_qty,-1320.5,4443.5,0,kept
+received_qty,-1313.1,4355.9,0,kept
+defect_qty,-44.5,95.5,218,kept
+days_late,-7.5,4.5,111,kept
+lead_time_days,2.5,14.5,111,kept
